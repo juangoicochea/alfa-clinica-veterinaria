@@ -38,10 +38,3 @@ js/vistas/            Interfaces: Vista (abstracta) → VistaPanel → paneles p
 js/App.js             Controlador: sesión y navegación
 docs/interfaces/      Interfaces de alta fidelidad (imágenes)
 ```
-
-## Publicar gratis en GitHub Pages
-
-1. Crea un repositorio **público** llamado `alfa-clinica-veterinaria` y sube estos archivos.
-2. En el repositorio: **Settings → Pages → Build and deployment → Source: Deploy from a branch**.
-3. Elige la rama `main` y la carpeta `/ (root)` y pulsa **Save**.
-4. En uno o dos minutos el sitio queda en `https://juangoicochea.github.io/alfa-clinica-veterinaria/`.
