@@ -1,0 +1,20 @@
+// Punto único de importación del modelo de dominio.
+export * from './Enumeraciones.js';
+export * from './validaciones.js';
+export { GeneradorId } from './GeneradorId.js';
+export { Usuario } from './Usuario.js';
+export { Cliente } from './Cliente.js';
+export { Recepcionista } from './Recepcionista.js';
+export { Veterinario } from './Veterinario.js';
+export { Administrador } from './Administrador.js';
+export { Servicio } from './Servicio.js';
+export { Consulta } from './Consulta.js';
+export { Cirugia } from './Cirugia.js';
+export { Hospitalizacion } from './Hospitalizacion.js';
+export { Estetica } from './Estetica.js';
+export { FabricaServicios } from './FabricaServicios.js';
+export { Mascota } from './Mascota.js';
+export { HistoriaClinica } from './HistoriaClinica.js';
+export { RegistroClinico } from './RegistroClinico.js';
+export { Cita } from './Cita.js';
+export { OrdenAtencion } from './OrdenAtencion.js';

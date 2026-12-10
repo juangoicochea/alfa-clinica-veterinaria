@@ -1,0 +1,12 @@
+{
+  "name": "alfa-clinica-veterinaria",
+  "version": "1.0.0",
+  "description": "Reingeniería del sitio web de Alfa Clínica Veterinaria con programación orientada a objetos en JavaScript",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "author": "Juan Carlos Goicochea",
+  "license": "MIT"
+}
