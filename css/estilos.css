@@ -58,10 +58,6 @@ small { font-size: .82em; }
 .marca--pie { color: #fff; margin-bottom: .9rem; }
 .marca--pie .marca__icono { background: var(--coral); }
 .pie__marca p { max-width: 34ch; color: #b9d6d0; }
-.pie__redes { display: flex; flex-wrap: wrap; gap: .4rem; }
-.pie__redes a { display: inline-flex; align-items: center; gap: .4rem; border: 1px solid rgb(255 255 255 / 25%); border-radius: 99px; padding: .32rem .75rem .32rem .6rem; font-size: .82rem; font-weight: 600; }
-.pie__redes svg { flex-shrink: 0; color: var(--coral); }
-.pie__redes a:hover { background: rgb(255 255 255 / 10%); text-decoration: none; }
 .pie .boton { color: #fff; }
 .pie .boton:hover { text-decoration: none; }
 .pie__legal { border-top: 1px solid rgb(255 255 255 / 12%); font-size: .8rem; color: #9cc0b9; }
