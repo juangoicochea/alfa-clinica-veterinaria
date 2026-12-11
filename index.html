@@ -24,10 +24,56 @@
   </main>
 
   <footer class="pie">
-    <div class="pie__interior">
-      <p>Proyecto académico · Programación Orientada a Objetos · Corporación Universitaria Iberoamericana, 2026.</p>
-      <p>Prototipo de reingeniería basado en el sitio de Alfa Clínica Veterinaria (Cali). Los datos se guardan solo en este navegador.
-        <button type="button" class="enlace" id="restablecer">Restablecer datos de demostración</button></p>
+    <div class="pie__interior pie__columnas">
+      <section class="pie__marca">
+        <a class="marca marca--pie" href="#/inicio" aria-label="Alfa Clínica Veterinaria, inicio">
+          <span class="marca__icono" id="marca-icono-pie"></span>
+          <span class="marca__texto"><strong>Alfa</strong> Clínica Veterinaria</span>
+        </a>
+        <p>Cuidamos la salud de tu mascota con consulta médica, cirugía, hospitalización y estética en Santiago de Cali.</p>
+        <div class="pie__redes">
+          <a href="https://wa.me/573137805505" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="https://www.instagram.com/alfa_veterinariaa" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.facebook.com/profile.php?id=100063631673390" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </section>
+
+      <nav class="pie__columna" aria-label="Servicios">
+        <h2>Servicios</h2>
+        <ul>
+          <li><a href="#/inicio">Consulta general y urgencias</a></li>
+          <li><a href="#/inicio">Vacunación y desparasitación</a></li>
+          <li><a href="#/inicio">Cirugía y esterilización</a></li>
+          <li><a href="#/inicio">Hospitalización</a></li>
+          <li><a href="#/inicio">Baño y peluquería</a></li>
+        </ul>
+      </nav>
+
+      <section class="pie__columna">
+        <h2>Horario</h2>
+        <ul>
+          <li><strong>Servicio 24 horas</strong><br>Todos los días</li>
+          <li><strong>Citas programadas</strong><br>Lunes a sábado<br>8:00 a. m. – 6:00 p. m.</li>
+        </ul>
+        <a class="boton boton--pequeno" href="#/acceso">Agenda tu cita</a>
+      </section>
+
+      <address class="pie__columna">
+        <h2>Contacto</h2>
+        <ul>
+          <li><a href="https://maps.app.goo.gl/kjtNdhv1ZcE62wwf7" target="_blank" rel="noopener">Cra. 2 # 52A-15, barrio Los Andes<br>Santiago de Cali, Valle del Cauca</a></li>
+          <li><a href="tel:+573137805505">+57 313 780 5505</a></li>
+          <li><a href="https://wa.me/573137805505" target="_blank" rel="noopener">Escríbenos por WhatsApp</a></li>
+        </ul>
+      </address>
+    </div>
+
+    <div class="pie__legal">
+      <div class="pie__interior">
+        <p>© 2026 Alfa Clínica Veterinaria. Todos los derechos reservados.</p>
+        <p>Prototipo académico de reingeniería · Los datos de prueba se guardan solo en este navegador ·
+          <button type="button" class="enlace" id="restablecer">Restablecer datos de demostración</button></p>
+      </div>
     </div>
   </footer>
 

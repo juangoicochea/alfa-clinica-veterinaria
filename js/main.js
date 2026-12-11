@@ -7,6 +7,6 @@ const app = new App({
   avisos: document.querySelector('#avisos'),
 });
 
-document.querySelector('#marca-icono').innerHTML = App.iconoMarca;
+document.querySelectorAll('#marca-icono, #marca-icono-pie').forEach((el) => { el.innerHTML = App.iconoMarca; });
 document.querySelector('#restablecer').addEventListener('click', () => app.restablecerDemo());
 app.iniciar();
